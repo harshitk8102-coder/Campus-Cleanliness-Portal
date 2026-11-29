@@ -33,7 +33,7 @@ const DEFAULT_REPORTS = [
     location: "Near Uni Mall",
     roomDetail: "Open Plaza Seating Area",
     status: "Resolved",
-    reportedBy: "Priyam Manglik (12616721)",
+    reportedBy: "Harshit kumar (12627270)",
     description: "Tables and seating benches were cleared, sanitised, and bins emptied by housekeeping staff.",
     updatedAt: "19 Nov 2026, 02:10 PM"
   },
@@ -44,7 +44,7 @@ const DEFAULT_REPORTS = [
     location: "Academic Block - School of Agriculture",
     roomDetail: "Ground Floor, Agronomy Lab 1",
     status: "Reported",
-    reportedBy: "Priyam Manglik (12616721)",
+    reportedBy: "Harshit kumar (12627270)",
     description: "Soil samples and tray packaging dropped in the walkway need immediate sweeping.",
     updatedAt: "19 Nov 2026, 03:40 PM"
   },
@@ -77,7 +77,7 @@ const DEFAULT_REPORTS = [
     location: "Academic Block - School of Physical Education",
     roomDetail: "Ground Floor Shower & Locker Zone",
     status: "Reported",
-    reportedBy: "Priyam Manglik (12616721)",
+    reportedBy: "Harshit kumar (12627270)",
     description: "Shower drainage overflowed onto the locker room floor; mop and suction cleanup requested.",
     updatedAt: "20 Nov 2026, 11:30 AM"
   },
@@ -110,7 +110,7 @@ const DEFAULT_REPORTS = [
     location: "UniPolis",
     roomDetail: "Main Auditorium Gate 2 Foyer",
     status: "Resolved",
-    reportedBy: "Priyam Manglik (12616721)",
+    reportedBy: "Harshit kumar (12627270)",
     description: "Event stage wrap and pamphlet discards cleared out by cleanup crew.",
     updatedAt: "20 Nov 2026, 04:00 PM"
   },
@@ -132,7 +132,7 @@ const DEFAULT_REPORTS = [
     location: "Food Court near Central Mess-1",
     roomDetail: "Outdoor Covered Deck, Table 14",
     status: "Reported",
-    reportedBy: "Priyam Manglik (12616721)",
+    reportedBy: "Harshit kumar (12627270)",
     description: "Plates and drink cups left uncleaned after evening tea rush; table sanitization required.",
     updatedAt: "21 Nov 2026, 05:40 PM"
   },
@@ -180,6 +180,10 @@ function migrateLegacyReports(reportsList) {
     }
     if (updated.id === "CLN-105" && updated.category !== "Corridor & Stairs") {
       updated.category = "Corridor & Stairs";
+      changed = true;
+    }
+    if (updated.reportedBy === "Priyam Manglik (12616721)") {
+      updated.reportedBy = "Harshit kumar (12627270)";
       changed = true;
     }
     return updated;
